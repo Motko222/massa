@@ -21,7 +21,7 @@ cp -r ~/massa/massa-node/config/staking_wallets  "$BK/massa-node/config/"
 cp -r ~/massa/massa-node/config/config.toml       "$BK/massa-node/config/"
 cp -r ~/massa/massa-node/config/node_privkey.key  "$BK/massa-node/config/"
 cp -r ~/massa/massa-client/wallets                "$BK/massa-client/"
-cp -r ~/massa/massa-client/config/config.toml     "$BK/massa-client/"
+[ -f ~/massa/massa-client/config/config.toml ] && cp ~/massa/massa-client/config/config.toml "$BK/massa-client/"  # optional, only exists if customised
 
 echo "Updating to $TAG..."
 cd ~/massa
